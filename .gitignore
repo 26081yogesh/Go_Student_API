@@ -35,3 +35,6 @@ go.work.sum
 
 # Database
 storage
+
+# Config File
+/config
